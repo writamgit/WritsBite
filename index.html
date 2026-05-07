@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writs Bite - A Premium Vibe</title>
+    <link rel="icon" type="image/png" href="images/icon_wb.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Writs<span>BITE</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Experience Culinary Excellence</h1>
+                <p>Discover our carefully crafted menu featuring the finest ingredients and innovative flavors</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn">View Menu</a>
+                    <a href="#contact" class="btn btn-outline">Reserve a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Story</h2>
+                <p>Learn about our passion for food and dedication to creating memorable dining experiences</p>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Restaurant Interior">
+                </div>
+                <div class="about-text">
+                    <h3>Welcome to Savory Bites</h3>
+                    <p>Founded in 2010, Savory Bites has been serving exceptional cuisine in a warm and inviting
+                        atmosphere. Our chef brings over 20 years of international experience to create dishes that
+                        delight the senses.</p>
+                    <p>We source only the freshest local ingredients and combine them with innovative techniques to
+                        deliver a dining experience unlike any other.</p>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div>
+                                <h4>Seasonal Menu</h4>
+                                <p>Our menu changes with the seasons to ensure peak freshness and flavor.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-wine-glass-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Extensive Wine List</h4>
+                                <p>Carefully curated selection of wines to complement your meal.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Explore our delicious offerings crafted with passion and creativity</p>
+            </div>
+            <div class="menu-tabs" id="menuTabs">
+                <button class="menu-tab-btn active" data-category="starters">Starters</button>
+                <button class="menu-tab-btn" data-category="mains">Main Courses</button>
+                <button class="menu-tab-btn" data-category="desserts">Desserts</button>
+                <button class="menu-tab-btn" data-category="drinks">Drinks</button>
+            </div>
+            <div class="menu-items">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Bruschetta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Tomato Bruschetta</h3>
+                            <span>₹799</span>
+                        </div>
+                        <p class="menu-item-desc">Toasted bread topped with tomatoes, garlic, fresh basil and olive oil
+                        </p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Calamari">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Crispy Calamari</h3>
+                            <span>₹1,199</span>
+                        </div>
+                        <p class="menu-item-desc">Lightly fried squid served with lemon aioli and marinara sauce</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <!-- Mains -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Steak">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Filet Mignon</h3>
+                            <span>₹2,599</span>
+                        </div>
+                        <p class="menu-item-desc">8oz grass-fed beef filet with roasted potatoes and seasonal vegetables
+                        </p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Pasta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Truffle Pasta</h3>
+                            <span>₹1,999</span>
+                        </div>
+                        <p class="menu-item-desc">House-made fettuccine with wild mushrooms and black truffle cream
+                            sauce</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Chocolate Cake">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Chocolate Lava Cake</h3>
+                            <span>₹699</span>
+                        </div>
+                        <p class="menu-item-desc">Warm chocolate cake with a molten center, served with vanilla ice
+                            cream</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Cheesecake">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>New York Cheesecake</h3>
+                            <span>₹599</span>
+                        </div>
+                        <p class="menu-item-desc">Classic creamy cheesecake with berry compote</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Cocktail">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Signature Cocktail</h3>
+                            <span>₹999</span>
+                        </div>
+                        <p class="menu-item-desc">Our house special with gin, elderflower liqueur, cucumber and mint</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Wine">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-title">
+                            <h3>Wine Selection</h3>
+                            <span>₹699+</span>
+                        </div>
+                        <p class="menu-item-desc">Ask your server about our extensive wine list featuring local and
+                            international selections</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Guests Say</h2>
+                <p>Hear from our satisfied customers about their dining experiences</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">"After 15 years in the culinary world, creating Writs Bite has been my
+                        proudest achievement. Every dish tells a story of our heritage and passion. Seeing guests enjoy
+                        our food the way my grandmother taught me to make it."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-author-img">
+                            <img src="images/writam.jpg" alt="Sarah Johnson">
+                        </div>
+                        <div class="testimonial-author-info">
+                            <h4>Writam Pal</h4>
+                            <p>Restaurant Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"I've dined at many restaurants around the world, and Writs Bites stands
+                        out as one of the best. The chef's creativity with flavors is unmatched. The wine pairing
+                        suggestions were spot on. A truly memorable evening."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-author-img">
+                            <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Michael Chen">
+                        </div>
+                        <div class="testimonial-author-info">
+                            <h4>Shreya Dutta</h4>
+                            <p>Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"Writs Bites redefines fine dining. The chef's bold flavor combinations
+                        – like their cardamom-infused lamb chops – showcase technical mastery with soul. This is where
+                        innovation meets tradition."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-author-img">
+                            <img src="images/abhi.jpg" alt="Michael Chen">
+                        </div>
+                        <div class="testimonial-author-info">
+                            <h4>Abhishek Tanti</h4>
+                            <p>Restaurant Critic</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"We celebrated our anniversary at Savory Bites and it was perfect from
+                        start to finish. The staff went above and beyond to make our evening special. The chocolate lava
+                        cake was the perfect ending to a fantastic meal."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-author-img">
+                            <img src="images/gopal.jpg" alt="Emily Rodriguez">
+                        </div>
+                        <div class="testimonial-author-info">
+                            <h4>Gopal Adhikari</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"In 40 years of judging mutton across India, I've never tasted nihari
+                        this perfect. The meat melts yet holds texture, with masala infused to the bone—a true Mughal
+                        masterpiece of slow cooking."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-author-img">
+                            <img src="images/surya.jpg" alt="Michael Chen">
+                        </div>
+                        <div class="testimonial-author-info">
+                            <h4>Surya Bagdi</h4>
+                            <p>Mutton Specialist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <div class="testimonial-dot active" data-slide="0"></div>
+                <div class="testimonial-dot" data-slide="1"></div>
+                <div class="testimonial-dot" data-slide="2"></div>
+                <div class="testimonial-dot" data-slide="3"></div>
+                <div class="testimonial-dot" data-slide="4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Food Gallery</h2>
+                <p>A visual journey through our culinary creations</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Food">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch to make a reservation or ask any questions</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Location</h3>
+                            <p>123 Rabindrapally, Suri, PIN 731101</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Phone</h3>
+                            <p>(825) 069-3625</p>
+                            <p>(XXX) 069-3625 (Reservations)</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Email</h3>
+                            <p>info@writsbite.com</p>
+                            <p>reservations@writsbite.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-info-text">
+                            <h3>Hours</h3>
+                            <p>Monday - Thursday: 11am - 10pm</p>
+                            <p>Friday - Saturday: 11am - 11pm</p>
+                            <p>Sunday: 10am - 9pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" class="form-control" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7+ People</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Make Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>About Us</h3>
+                    <p>Savory Bites is a modern restaurant dedicated to providing exceptional dining experiences through
+                        innovative cuisine and impeccable service.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates and special offers.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Writs Bite. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--Script File --> <!--Script File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
